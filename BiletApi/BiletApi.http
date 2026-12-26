@@ -1,0 +1,6 @@
+@BiletApi_HostAddress = http://localhost:5185
+
+GET {{BiletApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

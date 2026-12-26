@@ -1,0 +1,38 @@
+﻿[
+  {
+    "id": 1,
+    "name": "string",
+    "surname": "string",
+    "middlename": "string",
+    "phone": "+71233322333",
+    "address": "string",
+    "sumPay": 10.0
+  },
+  {
+    "id": 2,
+    "name": "sdad",
+    "surname": "asd",
+    "middlename": "asd",
+    "phone": "+7",
+    "address": "asd",
+    "sumPay": 6.0
+  },
+  {
+    "id": 3,
+    "name": "ddd",
+    "surname": "ddd",
+    "middlename": "ddd",
+    "phone": "+78788888888",
+    "address": "string",
+    "sumPay": 0
+  },
+  {
+    "id": 4,
+    "name": "asd",
+    "surname": "assd",
+    "middlename": "asd",
+    "phone": "+75687656633",
+    "address": "asd",
+    "sumPay": 12
+  }
+]

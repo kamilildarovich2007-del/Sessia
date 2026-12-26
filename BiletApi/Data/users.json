@@ -1,0 +1,56 @@
+﻿[
+  {
+    "id": 1,
+    "login": "admin",
+    "password": "admin",
+    "name": "Админа",
+    "surname": "Админова",
+    "middlename": "Админовна",
+    "role": "ADMIN"
+  },
+  {
+    "id": 2,
+    "login": "doc",
+    "password": "doc",
+    "name": "Врач",
+    "surname": "Врачов",
+    "middlename": "Врачович",
+    "role": "DOCTOR"
+  },
+  {
+    "id": 3,
+    "login": "asdsd",
+    "password": "sdsd",
+    "name": "sdad",
+    "surname": "asd",
+    "middlename": "asd",
+    "role": "DOCTOR"
+  },
+  {
+    "id": 4,
+    "login": "qwe",
+    "password": "qwe",
+    "name": "qwe",
+    "surname": "qwe",
+    "middlename": "qwe",
+    "role": "DOCTOR"
+  },
+  {
+    "id": 5,
+    "login": "qwee",
+    "password": "qwe",
+    "name": "qwe",
+    "surname": "qwe",
+    "middlename": "qwe",
+    "role": "DOCTOR"
+  },
+  {
+    "id": 6,
+    "login": "string",
+    "password": "string",
+    "name": "string",
+    "surname": "string",
+    "middlename": "string",
+    "role": "ADMIN"
+  }
+]

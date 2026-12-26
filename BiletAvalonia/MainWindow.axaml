@@ -1,0 +1,16 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="BiletAvalonia.MainWindow"
+        Title="BiletAvalonia">
+    <Grid>
+        <StackPanel Width="300" Height="200" Background="LightGray" Spacing="10">
+            <TextBlock Text="Авторизация" FontSize="26" Margin="0. 16. 0. 0" HorizontalAlignment="Center" />
+            <TextBox x:Name="loginTb" Width="200" Watermark="Введите логин" />
+            <TextBox x:Name="passwordTb" Width="200" Watermark="Введите пароль" />
+            <Button x:Name="loginBtn" Width="100" HorizontalAlignment="Center" Click="loginBtn_Click" Content="Войти"/>
+        </StackPanel>
+    </Grid>
+</Window>

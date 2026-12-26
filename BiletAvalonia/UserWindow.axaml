@@ -1,0 +1,112 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="900" d:DesignHeight="450"
+        Width="1200"
+        x:Class="BiletAvalonia.UserWindow"
+        xmlns:models="using:BiletAvalonia.models"
+        Title="UserWindow">
+  <Grid>
+    <TabControl>
+      <TabItem Header="Врачи" x:Name="doctorItem">
+        <Grid RowDefinitions="Auto, *" Margin="10">
+          <StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="10">
+            <TextBox x:Name="loginTB"  Watermark="Логин" Width="150" />
+            <TextBox x:Name="passwordTB"  Watermark="Пароль" Width="150" />
+            <TextBox x:Name="nameTB"  Watermark="Имя" Width="150" />
+            <TextBox x:Name="surnameTB"  Watermark="Фамилия" Width="150" />
+            <TextBox x:Name="middlenameTB"  Watermark="Отчество" Width="150" />
+            <Button x:Name="addBtn" Content="Добавить" Click="addBtn_Click" />
+          </StackPanel>
+          <ListBox Grid.Row="1" x:Name="doctorLV">
+            <ListBox.ItemTemplate>
+              <DataTemplate x:DataType="models:User">
+                  <Grid ColumnDefinitions="*, auto">
+                    <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="16">
+                      <TextBlock>
+                        <Run Text="Id" />
+                        <Run Text="{Binding id}"/>
+                      </TextBlock>
+                      <TextBlock>
+                        <Run Text="Логин"/>
+                        <Run Text="{Binding login}"/>
+                      </TextBlock>
+                      <TextBlock>
+                        <Run Text="Пароль"/>
+                        <Run Text="{Binding password}"/>
+                      </TextBlock>
+                      <TextBlock>
+                        <Run Text="Имя"/>
+                        <Run Text="{Binding name}"/>
+                      </TextBlock>
+                      <TextBlock>
+                        <Run Text="Фамилия"/>
+                        <Run Text="{Binding surname}"/>
+                      </TextBlock>
+                      <TextBlock>
+                        <Run Text="Отчество"/>
+                        <Run Text="{Binding middlename}"/>
+                      </TextBlock>
+                    </StackPanel>
+                  </Grid>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </Grid>
+      </TabItem>
+      <TabItem Header="Клиенты">
+        <Grid RowDefinitions="Auto, *" Margin="10">
+          <StackPanel Grid.Row="0" Orientation="Horizontal" Spacing="10">
+            <TextBox x:Name="namePatTB"  Watermark="Имя" Width="150" />
+            <TextBox x:Name="surnamePatTB"  Watermark="Фамилия" Width="150" />
+            <TextBox x:Name="middlenamePatTB"  Watermark="Отчество" Width="150" />
+            <TextBox x:Name="phoneTB"  Watermark="Телефон" Width="150" />
+            <TextBox x:Name="addressTB"  Watermark="Адрес" Width="150" />
+            <NumericUpDown x:Name="sumPayNum" Watermark="Задолженность" Width="150" Minimum="0" />
+            <Button x:Name="addPatBtn" Click="addPatBtn_Click" Content="Добавить" />
+            <Button x:Name="changePatBtn" Click="changePatBtn_Click" Content="Изменить"/>
+          </StackPanel>
+          <ListBox Grid.Row="1" x:Name="patietnsLV" SelectionChanged="patietnsLV_SelectionChanged">
+            <ListBox.ItemTemplate>
+              <DataTemplate x:DataType="models:Patient">
+                  <Grid ColumnDefinitions="*, auto">
+                    <StackPanel Grid.Column="0" Orientation="Horizontal" Spacing="16">
+                      <TextBlock>
+                        <Run Text="Id" />
+                        <Run Text="{Binding id}"/>
+                      </TextBlock>
+                      <TextBlock>
+                        <Run Text="Имя"/>
+                        <Run Text="{Binding name}"/>
+                      </TextBlock>
+                      <TextBlock>
+                        <Run Text="Фамилия"/>
+                        <Run Text="{Binding surname}"/>
+                      </TextBlock>
+                      <TextBlock>
+                        <Run Text="Отчество"/>
+                        <Run Text="{Binding middlename}"/>
+                      </TextBlock>
+                      <TextBlock>
+                        <Run Text="Телефон"/>
+                        <Run Text="{Binding phone}"/>
+                      </TextBlock>
+                      <TextBlock>
+                        <Run Text="Адрес"/>
+                        <Run Text="{Binding address}"/>
+                      </TextBlock>
+                      <TextBlock>
+                        <Run Text="Задолженность"/>
+                        <Run Text="{Binding sumPay}"/>
+                      </TextBlock>
+                    </StackPanel>
+                  </Grid>
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </Grid>
+      </TabItem>
+    </TabControl>
+  </Grid>
+</Window>
